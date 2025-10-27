@@ -1,43 +1,43 @@
-# 🛒 React eCommerce Store
+# 🛒 Ecommerce-CRA
 
-A modern and fully responsive eCommerce web app built with **React.js**, **Tailwind CSS**, and **Framer Motion**.  
-This project includes product listing, cart management, and a checkout flow — all with a sleek dark UI.
+A modern and fully responsive **eCommerce web application** built with **React.js (Create React App)**, **Tailwind CSS**, and **Framer Motion**.  
+Includes product listing, cart management, and checkout flow in a sleek dark-themed UI.
 
 ---
 
 ## 🚀 Features
 
-- 🛍️ Product listing with dynamic search  
-- 🛒 Add to cart, quantity updates, and remove items  
-- 💳 Checkout form with payment mock  
-- 📱 Fully responsive (mobile, tablet, desktop)  
-- 🌙 Modern dark mode UI with smooth animations  
+- 🛍️ Product list with search functionality  
+- 🛒 Add to cart, update quantities, and remove items  
+- 💳 Checkout form with summary and animated confirmation  
+- 📱 Fully responsive layout for mobile, tablet and desktop  
+- 🌙 Dark theme with accent color `#c084fc` and smooth animations  
 
 ---
 
 ## 🧰 Tech Stack
 
-- **Frontend:** React.js (Vite / CRA)
-- **Styling:** Tailwind CSS
-- **Animations:** Framer Motion
-- **State Management:** React Context API
-- **Hosting:** Netlify
+- **Frontend:** React.js (Create React App)  
+- **Styling:** Tailwind CSS  
+- **Animations:** Framer Motion  
+- **State Management:** React Context API (Cart Context)  
+- **Deployment:** Netlify  
 
 ---
 
-## 🛠️ Installation & Setup
+## 🛠️ Installation & Local Setup
 
-Follow these steps to run the project locally 👇
+To get the project running locally, follow these steps:
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/ArfaShoukat/Ecommerce-CRA.git
 
-# 2️⃣ Move into the project directory
-cd <repo-name>
+# 2️⃣ Change directory into project
+cd Ecommerce-CRA
 
 # 3️⃣ Install dependencies
 npm install
 
-# 4️⃣ Run the development server
+# 4️⃣ Run in development mode
 npm start
